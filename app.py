@@ -4,6 +4,17 @@ from src.vectorstore import add_text_to_store
 from src.vectorstore import get_random_chunk
 from src.generate import generate_question, evaluate_answer
 import os
+from pathlib import Path
+from src.vectorstore import PERSIST_DIR
+
+if not Path(PERSIST_DIR).exists():
+    with st.spinner("Setting up knowledge base for the first time... this may take a minute."):
+        from src.ingest import load_documents, chunk_documents
+        from src.vectorstore import build_vectorstore
+
+        documents = load_documents()
+        chunks = chunk_documents(documents)
+        build_vectorstore(chunks)
 
 st.set_page_config(page_title="Placement RAG Assistant", page_icon="📚")
 st.title("📚 Placement Prep Assistant")
