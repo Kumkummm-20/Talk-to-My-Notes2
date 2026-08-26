@@ -2,7 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) application that turns your own study notes into an interactive chatbot and study tool — built with LangChain, ChromaDB, and Groq.
 
-**[Live Demo →](https://talk-to-my-notes.streamlit.app)** *(update with your actual deployed URL)*
+**[Live Demo →](https://talk-to-my-notes-b8orvd8b5ngvydax4sftad.streamlit.app/)**
 
 ---
 
